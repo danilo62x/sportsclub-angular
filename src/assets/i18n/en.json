@@ -1,0 +1,803 @@
+{
+  "brand": "Arena",
+  "brandFull": "Arena — Sports Club",
+  "common": {
+    "search": "Search",
+    "noResults": "No results",
+    "previous": "Previous",
+    "next": "Next",
+    "back": "Back",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "confirm": "Confirm",
+    "edit": "Edit",
+    "remove": "Remove",
+    "add": "Add",
+    "all": "All",
+    "theme": "Theme",
+    "loading": "Loading",
+    "actions": "Actions",
+    "status": "Status",
+    "viewAll": "View all",
+    "optional": "optional",
+    "filters": "Filters",
+    "clearFilters": "Clear filters",
+    "sortBy": "Sort by",
+    "details": "Details",
+    "yes": "Yes",
+    "no": "No",
+    "none": "None",
+    "total": "Total",
+    "round": "Round",
+    "date": "Date",
+    "time": "Time",
+    "place": "Venue",
+    "opponent": "Opponent",
+    "position": "Position",
+    "player": "Player",
+    "team": "Team",
+    "points": "Points",
+    "apply": "Apply",
+    "select": "Select",
+    "today": "Today",
+    "week": "Week",
+    "month": "Month",
+    "from": "From",
+    "to": "To",
+    "note": "Note",
+    "empty": "Nothing here yet",
+    "matchesCount_one": "{{count}} match",
+    "matchesCount_other": "{{count}} matches",
+    "goalsCount_one": "{{count}} goal",
+    "goalsCount_other": "{{count}} goals",
+    "assistsCount_one": "{{count}} assist",
+    "assistsCount_other": "{{count}} assists",
+    "playersCount_one": "{{count}} player",
+    "playersCount_other": "{{count}} players",
+    "membersCount_one": "{{count}} member",
+    "membersCount_other": "{{count}} members",
+    "bookingsCount_one": "{{count}} booking",
+    "bookingsCount_other": "{{count}} bookings",
+    "roundsCount_one": "{{count}} round",
+    "roundsCount_other": "{{count}} rounds",
+    "daysCount_one": "{{count}} day",
+    "daysCount_other": "{{count}} days",
+    "hoursCount_one": "{{count}} hour",
+    "hoursCount_other": "{{count}} hours",
+    "eventsCount_one": "{{count}} event",
+    "eventsCount_other": "{{count}} events"
+  },
+  "nav": {
+    "home": "Home",
+    "squad": "Squad",
+    "standings": "Table",
+    "calendar": "Calendar",
+    "membership": "Join the club",
+    "login": "Sign in",
+    "register": "Sign up",
+    "dashboard": "Club area"
+  },
+  "appNav": {
+    "operationSection": "Season",
+    "squadSection": "Squad",
+    "clubSection": "Club",
+    "accountSection": "Account",
+    "dashboard": "Overview",
+    "squad": "Squad",
+    "lineup": "Lineup",
+    "matches": "Matches",
+    "championship": "Competition",
+    "courts": "Pitches",
+    "members": "Members",
+    "finance": "Finance",
+    "settings": "Settings",
+    "notifications": "Alerts",
+    "logout": "Sign out",
+    "viewSite": "View site",
+    "collapse": "Collapse menu",
+    "nextMatchTitle": "Next match",
+    "nextMatchDesc_one": "{{count}} player ruled out",
+    "nextMatchDesc_other": "{{count}} players ruled out",
+    "openLineup": "Build the lineup",
+    "newPlayer": "New player"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "tagline": "Founded in 1974, Arena Football Club is home to everyone who plays, cheers and keeps the club running.",
+    "notice": "Statutes",
+    "help": "Help",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  },
+  "cookie": {
+    "title": "This site uses cookies",
+    "desc": "We store your language and theme preferences to improve your visit.",
+    "policy": "Privacy policy",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "auth": {
+    "loginTitle": "Sign in to the club area",
+    "loginSubtitle": "Coaching staff and front office of Arena Football Club",
+    "email": "Email",
+    "password": "Password",
+    "remember": "Keep me signed in",
+    "forgot": "Forgot password",
+    "loginCta": "Sign in",
+    "loggingIn": "Signing in",
+    "loginError": "We could not sign you in. Check your details.",
+    "loginSuccess": "Welcome back!",
+    "noAccount": "No access yet?",
+    "registerCta": "Request an account",
+    "registerTitle": "Request access",
+    "registerSubtitle": "Create the coaching staff account in under a minute",
+    "name": "Full name",
+    "confirmPassword": "Confirm password",
+    "terms": "I have read and accept the statutes and the privacy policy",
+    "registerAction": "Create account",
+    "haveAccount": "Already have access?",
+    "loginLink": "Sign in",
+    "registerSuccess": "Account created successfully!",
+    "registerError": "Fill in every field to continue.",
+    "passwordMismatch": "The passwords do not match.",
+    "demoTitle": "Demo account",
+    "demoHint": "Any email and password sign in on this demo."
+  },
+  "position": {
+    "GOL": "Goalkeeper",
+    "ZAG": "Centre-back",
+    "LAT": "Full-back",
+    "VOL": "Defensive midfielder",
+    "MEI": "Midfielder",
+    "PON": "Winger",
+    "ATA": "Striker"
+  },
+  "foot": {
+    "destro": "Right-footed",
+    "canhoto": "Left-footed",
+    "ambidestro": "Two-footed"
+  },
+  "status": {
+    "match": {
+      "agendada": "Scheduled",
+      "encerrada": "Finished",
+      "adiada": "Postponed"
+    },
+    "member": {
+      "ativo": "Active",
+      "suspenso": "Suspended",
+      "cancelado": "Cancelled"
+    },
+    "booking": {
+      "confirmada": "Confirmed",
+      "cancelada": "Cancelled"
+    },
+    "fitness": {
+      "apto": "Fit",
+      "lesionado": "Injured",
+      "transicao": "Returning to fitness"
+    }
+  },
+  "venue": {
+    "casa": "At home",
+    "fora": "Away",
+    "casaShort": "Home",
+    "foraShort": "Away"
+  },
+  "plan": {
+    "torcedor": "Supporter",
+    "prata": "Silver",
+    "ouro": "Gold"
+  },
+  "planDesc": {
+    "torcedor": "Digital membership card, ticket discount and the club newsletter.",
+    "prata": "Everything in Supporter, plus a reserved seat and pitch booking.",
+    "ouro": "Everything in Silver, plus a guest at home games and booking priority."
+  },
+  "planPerks": {
+    "ticket": "Ticket discount",
+    "seat": "Numbered seat",
+    "court": "Pitch and court booking",
+    "guest": "A guest at home games",
+    "priority": "Priority on the booking calendar",
+    "store": "Discount at the official store",
+    "vote": "Vote at the general assembly"
+  },
+  "eventKind": {
+    "gol": "Goal",
+    "gol-contra": "Own goal",
+    "assistencia": "Assist",
+    "amarelo": "Yellow card",
+    "vermelho": "Red card",
+    "vermelho-direto": "Straight red",
+    "entra": "Came on",
+    "sai": "Came off"
+  },
+  "courtKind": {
+    "campo": "Full pitch",
+    "society": "Small-sided pitch",
+    "quadra": "Sports court",
+    "areia": "Beach court"
+  },
+  "clubEvent": {
+    "treino": "Training",
+    "jogo": "Match",
+    "evento": "Event",
+    "assembleia": "Assembly"
+  },
+  "tieBreak": {
+    "pontos": "points",
+    "vitorias": "number of wins",
+    "saldo": "goal difference",
+    "golsPro": "goals scored",
+    "confronto": "head-to-head",
+    "footerTitle": "How each tie was broken",
+    "footerHint": "The order of the criteria is points, wins, goal difference, goals scored and, last of all, the head-to-head result.",
+    "row": "{{ahead}} finished ahead of {{behind}} on {{criterion}}",
+    "badge": "Tie broken on {{criterion}}"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Regional Championship 2026",
+      "title": "The neighbourhood club that plays like the big ones",
+      "subtitle": "Squad, table, calendar and the membership card — everything that happens inside and outside the four lines of Arena Football Club.",
+      "ctaMembership": "I want to join",
+      "ctaSquad": "Meet the squad",
+      "nextMatch": "Next match",
+      "round": "Round {{round}}",
+      "kickoff": "Kick-off",
+      "field": "Venue"
+    },
+    "countdown": {
+      "days": "days",
+      "hours": "h",
+      "minutes": "min",
+      "seconds": "s"
+    },
+    "lastResult": {
+      "title": "Latest result",
+      "subtitle": "Round {{round}} · {{date}}",
+      "sheet": "View the match sheet"
+    },
+    "table": {
+      "title": "Where we stand",
+      "subtitle_one": "Table after {{count}} round, with the criterion that broke each tie",
+      "subtitle_other": "Table after {{count}} rounds, with the criterion that broke each tie",
+      "full": "See the full table"
+    },
+    "squad": {
+      "title": "Squad highlights",
+      "subtitle": "Goals and assists of the season, straight from the match sheets",
+      "all": "See the whole squad"
+    },
+    "membership": {
+      "title": "Be part of the club",
+      "subtitle": "Arena members pay less at the gate, book pitches and help steer the club at the assembly.",
+      "cta": "See the plans"
+    },
+    "stats": {
+      "members": "Active members",
+      "squad": "Registered players",
+      "winRate": "Points won",
+      "goals": "Goals this season"
+    }
+  },
+  "squad": {
+    "title": "Squad",
+    "subtitle_one": "{{count}} player registered for the {{season}} Regional Championship",
+    "subtitle_other": "{{count}} players registered for the {{season}} Regional Championship",
+    "filterPosition": "Position",
+    "empty": "No player in this position",
+    "number": "Shirt",
+    "age_one": "{{count}} year old",
+    "age_other": "{{count}} years old",
+    "matches": "Matches",
+    "goals": "Goals",
+    "assists": "Assists",
+    "cards": "Cards",
+    "profile": "View profile",
+    "unavailableNote": "Out for the next round"
+  },
+  "player": {
+    "notFound": "Player not found",
+    "notFoundText": "This player is no longer on the registered squad.",
+    "back": "Back to the squad",
+    "season": "{{season}} season",
+    "profile": "Player file",
+    "born": "Date of birth",
+    "since": "At the club since",
+    "foot": "Preferred foot",
+    "height": "Height",
+    "weight": "Weight",
+    "minutes": "Minutes played",
+    "history": "Match history",
+    "historyEmpty": "Has not featured this season yet.",
+    "cardsTitle": "Cards and suspension",
+    "cardsEmpty": "No cards this season.",
+    "pending": "Yellow cards pending",
+    "pendingHint_one": "Every {{count}} yellow card means one match banned and the counter resets.",
+    "pendingHint_other": "Every {{count}} yellow cards mean one match banned and the counter resets.",
+    "suspended": "Banned for round {{round}}",
+    "suspendedRounds": "Serving a ban in rounds {{rounds}}",
+    "started": "Started",
+    "cameOn": "Came on at {{minute}}'"
+  },
+  "standings": {
+    "title": "Table and results",
+    "subtitle_one": "{{season}} Regional Championship · {{count}} round played",
+    "subtitle_other": "{{season}} Regional Championship · {{count}} rounds played",
+    "tabTable": "Table",
+    "tabRounds": "Rounds",
+    "position": "#",
+    "team": "Team",
+    "played": "P",
+    "won": "W",
+    "drawn": "D",
+    "lost": "L",
+    "goalsFor": "GF",
+    "goalsAgainst": "GA",
+    "diff": "GD",
+    "points": "Pts",
+    "form": "Last 5",
+    "zonePromo": "Promotion places",
+    "zoneRelegation": "Relegation places",
+    "roundLabel": "Round {{round}}",
+    "notPlayed": "To be played",
+    "legendTitle": "Key",
+    "legend": "P played · W won · D drawn · L lost · GF goals for · GA goals against · GD goal difference · Pts points"
+  },
+  "match": {
+    "notFound": "Match not found",
+    "notFoundText": "This match is not part of the current season calendar.",
+    "back": "Back to the calendar",
+    "lineups": "Lineups",
+    "ourLineup": "Arena",
+    "opponentLineup": "{{team}}",
+    "bench": "Substitutes",
+    "timeline": "Match sheet timeline",
+    "timelineEmpty": "The match sheet has not been filled in yet.",
+    "formation": "{{formation}} formation",
+    "scheduledFor": "Scheduled for {{date}}",
+    "postponed": "Match postponed — new date to be confirmed",
+    "goals": "Goals",
+    "cards": "Cards",
+    "substitutions": "Substitutions",
+    "opponentPlayer": "Opposition player"
+  },
+  "calendar": {
+    "title": "Club calendar",
+    "subtitle": "Matches, training sessions and events in the coming weeks",
+    "filterAll": "Everything",
+    "empty": "Nothing scheduled under this filter",
+    "matchLink": "View the match",
+    "upcomingMatches": "Upcoming matches",
+    "agenda": "This week's agenda"
+  },
+  "membership": {
+    "title": "Join Arena",
+    "subtitle": "Three plans, one club. Pick yours and join the green-and-white family.",
+    "plansTitle": "Plans",
+    "plansSubtitle": "Monthly fee with no lock-in, cancel whenever you want.",
+    "perMonth": "/month",
+    "choose": "Join {{plan}}",
+    "chosen": "Selected plan",
+    "compare": "Benefits compared",
+    "join": {
+      "title": "Membership form",
+      "subtitle": "Fill in your details and the front office completes the registration within two working days.",
+      "name": "Full name",
+      "email": "Email",
+      "document": "Tax ID",
+      "phone": "Phone",
+      "plan": "Plan",
+      "submit": "Send the form",
+      "success": "Form sent! The front office will get in touch.",
+      "requiredName": "Enter your full name",
+      "requiredEmail": "Enter a valid email",
+      "requiredDocument": "Enter your tax ID",
+      "requiredPhone": "Enter a phone number"
+    },
+    "card": {
+      "title": "My membership card",
+      "subtitle": "Status of the demo member",
+      "since": "Member since",
+      "plan": "Plan",
+      "fee": "Monthly fee",
+      "nextDue": "Outstanding month",
+      "reserveRight": "Right to book a pitch",
+      "allowed": "Allowed",
+      "blocked": "Blocked",
+      "blockedText": "The {{month}} fee is {{days}} overdue — beyond the {{limit}} of grace, pitch booking is blocked.",
+      "okText": "Fees are up to date. Pitch and court booking is available.",
+      "settle": "Settle it now",
+      "settled": "Fee settled. Booking is available again!"
+    }
+  },
+  "dashboard": {
+    "title": "Overview",
+    "subtitle": "The club in numbers, straight from the match sheets and the front office",
+    "kpi": {
+      "winRate": "Points won",
+      "winRateHint": "{{won}}W {{drawn}}D {{lost}}L in {{played}} matches",
+      "members": "Active members",
+      "membersHint": "of {{total}} registered",
+      "delinquency": "Overdue fees",
+      "delinquencyHint_one": "{{count}} member with an overdue fee",
+      "delinquencyHint_other": "{{count}} members with an overdue fee",
+      "nextMatch": "Next match",
+      "nextMatchHint": "Round {{round}} · {{date}}"
+    },
+    "chart": {
+      "title": "Points accumulated by round",
+      "hint_one": "{{count}} round played",
+      "hint_other": "{{count}} rounds played",
+      "series": "Points"
+    },
+    "missing": {
+      "title": "Players out for round {{round}}",
+      "subtitle": "Who the lineup will not accept, and why",
+      "empty": "Full squad available.",
+      "open": "Open the lineup"
+    },
+    "scorers": {
+      "title": "Top scorers",
+      "empty": "No goals recorded yet."
+    },
+    "upcoming": {
+      "title": "Coming up",
+      "empty": "Nothing scheduled."
+    }
+  },
+  "squadAdmin": {
+    "title": "Squad",
+    "subtitle": "Registry of the players signed for the season",
+    "new": "New player",
+    "edit": "Edit player",
+    "columns": {
+      "number": "#",
+      "name": "Player",
+      "position": "Position",
+      "foot": "Foot",
+      "age": "Age",
+      "fitness": "Fitness",
+      "matches": "M",
+      "goals": "G",
+      "cards": "Cards"
+    },
+    "form": {
+      "name": "Full name",
+      "nickname": "Known as",
+      "number": "Shirt number",
+      "position": "Position",
+      "foot": "Preferred foot",
+      "birthAt": "Date of birth",
+      "since": "At the club since",
+      "fitness": "Fitness status",
+      "fitnessNote": "Medical note",
+      "height": "Height (cm)",
+      "weight": "Weight (kg)",
+      "requiredName": "Enter the name",
+      "requiredNumber": "Enter a number between 1 and 99"
+    },
+    "saved": "Player saved.",
+    "removed": "Player removed from the squad.",
+    "removeConfirm": "Remove {{name}} from the squad?",
+    "removeText": "The match sheets where he appears lose his record."
+  },
+  "lineup": {
+    "title": "Lineup",
+    "subtitle": "Round {{round}} against {{opponent}} · {{venue}}",
+    "match": "Match",
+    "formation": "Formation",
+    "starters": "Starting eleven",
+    "bench": "Bench",
+    "missing": "Unavailable",
+    "missingEmpty": "Nobody out through suspension or injury.",
+    "slotEmpty": "Free slot",
+    "pickTitle": "Pick a player for the {{slot}} slot",
+    "pickHint": "The {{slot}} slot calls for {{positions}}. Out of position goes in with a warning; unavailable does not go in at all.",
+    "clear": "Clear the slot",
+    "natural": "In position",
+    "outOfPosition": "Out of position",
+    "unavailable": "Unavailable",
+    "warnOutOfPosition": "{{player}} is a {{position}} and was placed in the {{slot}} slot.",
+    "blockedToast": "{{player}} cannot be selected: {{reason}}.",
+    "assigned": "{{player}} placed in the {{slot}} slot.",
+    "reason": {
+      "suspenso": "suspended",
+      "lesionado": "injured",
+      "transicao": "returning to fitness"
+    },
+    "cause": {
+      "amarelos": "3rd yellow card",
+      "vermelho": "red card",
+      "vermelho-direto": "straight red"
+    },
+    "roundsLeft_one": "serving {{count}} round of the ban",
+    "roundsLeft_other": "serving {{count}} rounds of the ban",
+    "incomplete_one": "{{count}} slot still to fill.",
+    "incomplete_other": "{{count}} slots still to fill.",
+    "complete_one": "Team complete with {{count}} starter.",
+    "complete_other": "Team complete with {{count}} starters.",
+    "benchHint": "Tap an available player to put them on the bench.",
+    "available": "Available",
+    "saved": "Lineup saved.",
+    "formationChanged": "Formation changed to {{formation}}."
+  },
+  "matches": {
+    "title": "Matches",
+    "subtitle": "Official calendar of the {{season}} Regional Championship",
+    "new": "New match",
+    "edit": "Edit match",
+    "columns": {
+      "round": "Round",
+      "date": "Date",
+      "opponent": "Opponent",
+      "venue": "Home/away",
+      "field": "Venue",
+      "score": "Score",
+      "status": "Status"
+    },
+    "form": {
+      "round": "Round",
+      "date": "Date and time",
+      "opponent": "Opponent",
+      "venue": "Home or away",
+      "field": "Venue",
+      "status": "Status",
+      "goalsFor": "Arena goals",
+      "goalsAgainst": "Opponent goals",
+      "scoreHint": "The score of a finished match is recalculated from the match sheet."
+    },
+    "openSheet": "Match sheet",
+    "openLineup": "Lineup",
+    "saved": "Match saved.",
+    "removed": "Match removed.",
+    "removeConfirm": "Remove the round {{round}} match?",
+    "removeText": "The match sheet and the lineup for this match are deleted with it.",
+    "filterStatus": "Status"
+  },
+  "sheet": {
+    "title": "Match sheet",
+    "subtitle": "Round {{round}} · {{home}} {{score}} {{away}}",
+    "notFound": "Match sheet not found",
+    "notFoundText": "This match does not exist in the calendar.",
+    "back": "Back to matches",
+    "add": "Record an incident",
+    "kind": "Incident",
+    "minute": "Minute",
+    "player": "Player",
+    "opponentPlayer": "Opposition (no Arena player)",
+    "noteLabel": "Referee note",
+    "addCta": "Record",
+    "timeline": "Incidents",
+    "timelineEmpty": "No incident recorded.",
+    "removeEvent": "Delete incident",
+    "added": "Incident recorded — suspensions recalculated.",
+    "removedEvent": "Incident deleted — suspensions recalculated.",
+    "suspensionsTitle": "Suspensions after this match sheet",
+    "suspensionsEmpty": "No player picks up a ban from this match.",
+    "suspensionRow": "{{player}} — {{cause}} · out for round {{rounds}}",
+    "score": "Derived score",
+    "scoreHint": "The score above is counted from the incidents, not typed in."
+  },
+  "championship": {
+    "title": "Competition",
+    "subtitle": "Table, top scorers and rounds of the {{season}} Regional",
+    "tabTable": "Table",
+    "tabScorers": "Top scorers",
+    "tabRounds": "Rounds",
+    "scorers": {
+      "player": "Player",
+      "goals": "Goals",
+      "assists": "Assists",
+      "matches": "Matches",
+      "average": "Average",
+      "empty": "No goals recorded so far."
+    },
+    "roundSelect": "Round"
+  },
+  "courts": {
+    "title": "Pitches",
+    "subtitle": "Weekly calendar, bookings and clashes",
+    "week": "Week of {{date}}",
+    "prevWeek": "Previous week",
+    "nextWeek": "Next week",
+    "court": "Pitch",
+    "newBooking": "New booking",
+    "hourlyRate": "{{value}} / hour",
+    "openHours": "Open from {{from}} to {{to}}",
+    "form": {
+      "court": "Pitch",
+      "member": "Member",
+      "date": "Day",
+      "from": "From",
+      "to": "To",
+      "submit": "Book"
+    },
+    "created": "Booking confirmed.",
+    "canceled": "Booking cancelled.",
+    "cancelConfirm": "Cancel this booking?",
+    "error": {
+      "conflito": "Time clash",
+      "conflitoText": "{{member}} already booked this pitch from {{from}} to {{to}}.",
+      "teto": "Weekly cap reached",
+      "tetoText": "{{member}} has already booked {{used}} this week and the cap is {{limit}}.",
+      "bloqueado": "Member in arrears",
+      "bloqueadoText": "The membership fee is {{days}} overdue — booking stays blocked until it is settled.",
+      "fechado": "Outside opening hours",
+      "fechadoText": "This pitch is open from {{from}} to {{to}}.",
+      "horario": "Invalid time",
+      "horarioText": "The end time must be after the start time."
+    },
+    "legend": {
+      "booked": "Booked",
+      "free": "Free",
+      "canceled": "Cancelled"
+    },
+    "hoursUsed": "{{used}} of {{limit}} this week",
+    "weekEmpty": "No booking this week.",
+    "cancelReason": {
+      "conflito": "Refused because of a time clash"
+    },
+    "occupancy": "Occupancy this week"
+  },
+  "members": {
+    "title": "Members",
+    "subtitle": "Membership roll, plans and payment history",
+    "new": "New member",
+    "edit": "Edit member",
+    "columns": {
+      "name": "Member",
+      "plan": "Plan",
+      "status": "Status",
+      "since": "Since",
+      "dues": "Fee",
+      "document": "Document"
+    },
+    "form": {
+      "name": "Full name",
+      "email": "Email",
+      "document": "Tax ID",
+      "plan": "Plan",
+      "status": "Status",
+      "joinedAt": "Member since",
+      "requiredName": "Enter the name",
+      "requiredEmail": "Enter a valid email"
+    },
+    "filterPlan": "Plan",
+    "filterStatus": "Status",
+    "onlyLate": "In arrears only",
+    "drawer": {
+      "title": "Member history",
+      "history": "Fees",
+      "paid": "Paid on {{date}}",
+      "open": "Outstanding",
+      "markPaid": "Mark as paid",
+      "markOpen": "Reverse",
+      "blocked": "Booking blocked for {{days}}",
+      "allowed": "Nothing outstanding — can book",
+      "bookings": "Recent bookings",
+      "bookingsEmpty": "No booking on record."
+    },
+    "saved": "Member saved.",
+    "removed": "Member removed.",
+    "removeConfirm": "Remove {{name}} from the membership roll?",
+    "duesPaid": "Payment recorded.",
+    "duesOpen": "Payment reversed."
+  },
+  "finance": {
+    "title": "Finance",
+    "subtitle": "Membership fees, arrears and the club's cash",
+    "month": "Month",
+    "kpi": {
+      "billed": "Fees billed",
+      "billedHint_one": "{{count}} invoice issued",
+      "billedHint_other": "{{count}} invoices issued",
+      "received": "Received",
+      "receivedHint_one": "{{count}} paid",
+      "receivedHint_other": "{{count}} paid",
+      "open": "Outstanding",
+      "openHint_one": "{{count}} unpaid",
+      "openHint_other": "{{count}} unpaid",
+      "balance": "Balance",
+      "balanceHint": "Revenue minus expenses"
+    },
+    "chart": {
+      "title": "Revenue and expenses by month",
+      "revenue": "Revenue",
+      "expense": "Expenses"
+    },
+    "duesTitle": "Fees for the month",
+    "entriesTitle": "Entries for the month",
+    "delinquentTitle": "In arrears",
+    "delinquentEmpty": "Nobody with an overdue fee.",
+    "columns": {
+      "member": "Member",
+      "plan": "Plan",
+      "amount": "Amount",
+      "paidAt": "Payment",
+      "description": "Description",
+      "category": "Category",
+      "kind": "Type",
+      "date": "Date",
+      "late": "Overdue"
+    },
+    "kind": {
+      "receita": "Revenue",
+      "despesa": "Expense"
+    },
+    "category": {
+      "patrocinio": "Sponsorship",
+      "bilheteria": "Gate receipts",
+      "quadras": "Pitch rental",
+      "bar": "Bar and canteen",
+      "eventos": "Events",
+      "arbitragem": "Match officials",
+      "material": "Kit and equipment",
+      "manutencao": "Maintenance",
+      "comissao": "Coaching staff",
+      "transporte": "Travel",
+      "utilidades": "Water, power and internet",
+      "mensalidades": "Membership fees"
+    },
+    "empty": "No entry for this month."
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Profile, club, competition rules and preferences",
+    "tabs": {
+      "profile": "Profile",
+      "club": "Club",
+      "rules": "Rules",
+      "appearance": "Appearance"
+    },
+    "profile": {
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "registration": "Federation licence",
+      "saved": "Profile updated."
+    },
+    "club": {
+      "name": "Club name",
+      "shortName": "Abbreviation",
+      "city": "City",
+      "field": "Home ground",
+      "founded": "Founded",
+      "saved": "Club details updated."
+    },
+    "rules": {
+      "yellows": "Yellow cards for a ban",
+      "yellowsHint": "On reaching this total the player misses one match and the counter resets.",
+      "red": "Matches banned for a red card",
+      "directRed": "Matches banned for a straight red",
+      "weekly": "Booking cap per member per week",
+      "blockDays": "Days overdue that block booking",
+      "prices": "Monthly fee by plan",
+      "saved": "Rules updated — suspensions and bookings already use the new values."
+    },
+    "appearance": {
+      "darkMode": "Dark mode",
+      "darkModeHint": "The preference is saved in this browser.",
+      "language": "Language",
+      "reset": "Restore demo data",
+      "resetHint": "Puts the squad, the competition, the pitches and the membership roll back to their original state.",
+      "resetCta": "Restore",
+      "resetDone": "Demo data restored."
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The link you followed does not exist any more — or never existed in the dressing room.",
+    "home": "Go to the home page",
+    "squad": "See the squad"
+  },
+  "notifications": {
+    "suspension": "{{name}} is banned for round {{round}}",
+    "dues_one": "{{count}} member with an overdue fee",
+    "dues_other": "{{count}} members with an overdue fee",
+    "match": "Round {{round}} against {{opponent}}"
+  }
+}

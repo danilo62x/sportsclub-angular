@@ -1,0 +1,803 @@
+{
+  "brand": "Arena",
+  "brandFull": "Arena — Clube esportivo",
+  "common": {
+    "search": "Buscar",
+    "noResults": "Nenhum resultado",
+    "previous": "Anterior",
+    "next": "Avançar",
+    "back": "Voltar",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "close": "Fechar",
+    "confirm": "Confirmar",
+    "edit": "Editar",
+    "remove": "Remover",
+    "add": "Adicionar",
+    "all": "Todos",
+    "theme": "Tema",
+    "loading": "Carregando",
+    "actions": "Ações",
+    "status": "Situação",
+    "viewAll": "Ver tudo",
+    "optional": "opcional",
+    "filters": "Filtros",
+    "clearFilters": "Limpar filtros",
+    "sortBy": "Ordenar por",
+    "details": "Detalhes",
+    "yes": "Sim",
+    "no": "Não",
+    "none": "Nenhum",
+    "total": "Total",
+    "round": "Rodada",
+    "date": "Data",
+    "time": "Horário",
+    "place": "Local",
+    "opponent": "Adversário",
+    "position": "Posição",
+    "player": "Jogador",
+    "team": "Time",
+    "points": "Pontos",
+    "apply": "Aplicar",
+    "select": "Selecione",
+    "today": "Hoje",
+    "week": "Semana",
+    "month": "Mês",
+    "from": "Início",
+    "to": "Fim",
+    "note": "Observação",
+    "empty": "Nada por aqui ainda",
+    "matchesCount_one": "{{count}} jogo",
+    "matchesCount_other": "{{count}} jogos",
+    "goalsCount_one": "{{count}} gol",
+    "goalsCount_other": "{{count}} gols",
+    "assistsCount_one": "{{count}} assistência",
+    "assistsCount_other": "{{count}} assistências",
+    "playersCount_one": "{{count}} jogador",
+    "playersCount_other": "{{count}} jogadores",
+    "membersCount_one": "{{count}} sócio",
+    "membersCount_other": "{{count}} sócios",
+    "bookingsCount_one": "{{count}} reserva",
+    "bookingsCount_other": "{{count}} reservas",
+    "roundsCount_one": "{{count}} rodada",
+    "roundsCount_other": "{{count}} rodadas",
+    "daysCount_one": "{{count}} dia",
+    "daysCount_other": "{{count}} dias",
+    "hoursCount_one": "{{count}} hora",
+    "hoursCount_other": "{{count}} horas",
+    "eventsCount_one": "{{count}} evento",
+    "eventsCount_other": "{{count}} eventos"
+  },
+  "nav": {
+    "home": "Início",
+    "squad": "Elenco",
+    "standings": "Tabela",
+    "calendar": "Calendário",
+    "membership": "Seja sócio",
+    "login": "Entrar",
+    "register": "Cadastrar",
+    "dashboard": "Área do clube"
+  },
+  "appNav": {
+    "operationSection": "Temporada",
+    "squadSection": "Elenco",
+    "clubSection": "Clube",
+    "accountSection": "Conta",
+    "dashboard": "Visão geral",
+    "squad": "Elenco",
+    "lineup": "Escalação",
+    "matches": "Partidas",
+    "championship": "Campeonato",
+    "courts": "Quadras",
+    "members": "Sócios",
+    "finance": "Financeiro",
+    "settings": "Configurações",
+    "notifications": "Avisos",
+    "logout": "Sair",
+    "viewSite": "Ver o site",
+    "collapse": "Recolher menu",
+    "nextMatchTitle": "Próxima partida",
+    "nextMatchDesc_one": "{{count}} desfalque confirmado",
+    "nextMatchDesc_other": "{{count}} desfalques confirmados",
+    "openLineup": "Montar escalação",
+    "newPlayer": "Novo jogador"
+  },
+  "footer": {
+    "rights": "Todos os direitos reservados.",
+    "tagline": "Fundado em 1974, o Arena Futebol Clube é a casa de quem joga, torce e faz o clube acontecer.",
+    "notice": "Estatuto",
+    "help": "Ajuda",
+    "privacy": "Privacidade",
+    "terms": "Termos"
+  },
+  "cookie": {
+    "title": "Este site usa cookies",
+    "desc": "Guardamos preferências de idioma e tema para melhorar sua visita.",
+    "policy": "Política de privacidade",
+    "accept": "Aceitar",
+    "decline": "Recusar"
+  },
+  "auth": {
+    "loginTitle": "Entrar na área do clube",
+    "loginSubtitle": "Comissão técnica e secretaria do Arena Futebol Clube",
+    "email": "E-mail",
+    "password": "Senha",
+    "remember": "Continuar conectado",
+    "forgot": "Esqueci a senha",
+    "loginCta": "Entrar",
+    "loggingIn": "Entrando",
+    "loginError": "Não foi possível entrar. Confira os dados.",
+    "loginSuccess": "Bem-vindo de volta!",
+    "noAccount": "Ainda não tem acesso?",
+    "registerCta": "Solicitar cadastro",
+    "registerTitle": "Solicitar acesso",
+    "registerSubtitle": "Crie a conta da comissão técnica em menos de um minuto",
+    "name": "Nome completo",
+    "confirmPassword": "Confirme a senha",
+    "terms": "Li e aceito o estatuto e a política de privacidade",
+    "registerAction": "Criar conta",
+    "haveAccount": "Já tem acesso?",
+    "loginLink": "Entrar",
+    "registerSuccess": "Conta criada com sucesso!",
+    "registerError": "Preencha todos os campos para continuar.",
+    "passwordMismatch": "As senhas não são iguais.",
+    "demoTitle": "Conta de demonstração",
+    "demoHint": "Qualquer e-mail e senha entram nesta demonstração."
+  },
+  "position": {
+    "GOL": "Goleiro",
+    "ZAG": "Zagueiro",
+    "LAT": "Lateral",
+    "VOL": "Volante",
+    "MEI": "Meia",
+    "PON": "Ponta",
+    "ATA": "Atacante"
+  },
+  "foot": {
+    "destro": "Destro",
+    "canhoto": "Canhoto",
+    "ambidestro": "Ambidestro"
+  },
+  "status": {
+    "match": {
+      "agendada": "Agendada",
+      "encerrada": "Encerrada",
+      "adiada": "Adiada"
+    },
+    "member": {
+      "ativo": "Ativo",
+      "suspenso": "Suspenso",
+      "cancelado": "Cancelado"
+    },
+    "booking": {
+      "confirmada": "Confirmada",
+      "cancelada": "Cancelada"
+    },
+    "fitness": {
+      "apto": "Apto",
+      "lesionado": "Lesionado",
+      "transicao": "Em transição"
+    }
+  },
+  "venue": {
+    "casa": "Em casa",
+    "fora": "Fora de casa",
+    "casaShort": "Casa",
+    "foraShort": "Fora"
+  },
+  "plan": {
+    "torcedor": "Torcedor",
+    "prata": "Prata",
+    "ouro": "Ouro"
+  },
+  "planDesc": {
+    "torcedor": "Carteirinha digital, desconto na bilheteria e newsletter do clube.",
+    "prata": "Tudo do Torcedor, mais cadeira reservada e reserva de quadra.",
+    "ouro": "Tudo do Prata, mais acompanhante em jogos e prioridade nas quadras."
+  },
+  "planPerks": {
+    "ticket": "Desconto na bilheteria",
+    "seat": "Cadeira numerada",
+    "court": "Reserva de campo e quadra",
+    "guest": "Acompanhante em jogos em casa",
+    "priority": "Prioridade na agenda das quadras",
+    "store": "Desconto na loja oficial",
+    "vote": "Voto na assembleia"
+  },
+  "eventKind": {
+    "gol": "Gol",
+    "gol-contra": "Gol contra",
+    "assistencia": "Assistência",
+    "amarelo": "Cartão amarelo",
+    "vermelho": "Cartão vermelho",
+    "vermelho-direto": "Vermelho direto",
+    "entra": "Entrou",
+    "sai": "Saiu"
+  },
+  "courtKind": {
+    "campo": "Campo oficial",
+    "society": "Society",
+    "quadra": "Quadra poliesportiva",
+    "areia": "Areia"
+  },
+  "clubEvent": {
+    "treino": "Treino",
+    "jogo": "Jogo",
+    "evento": "Evento",
+    "assembleia": "Assembleia"
+  },
+  "tieBreak": {
+    "pontos": "pontos",
+    "vitorias": "número de vitórias",
+    "saldo": "saldo de gols",
+    "golsPro": "gols pró",
+    "confronto": "confronto direto",
+    "footerTitle": "Como cada empate foi desfeito",
+    "footerHint": "A ordem dos critérios é: pontos, vitórias, saldo de gols, gols pró e, por último, o confronto direto.",
+    "row": "{{ahead}} ficou à frente de {{behind}} por {{criterion}}",
+    "badge": "Desempate: {{criterion}}"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Campeonato Regional 2026",
+      "title": "O clube do bairro que joga como gente grande",
+      "subtitle": "Elenco, tabela, calendário e a carteirinha do sócio — tudo o que acontece dentro e fora das quatro linhas do Arena Futebol Clube.",
+      "ctaMembership": "Quero ser sócio",
+      "ctaSquad": "Conhecer o elenco",
+      "nextMatch": "Próxima partida",
+      "round": "Rodada {{round}}",
+      "kickoff": "Bola rolando",
+      "field": "Local"
+    },
+    "countdown": {
+      "days": "dias",
+      "hours": "h",
+      "minutes": "min",
+      "seconds": "s"
+    },
+    "lastResult": {
+      "title": "Último resultado",
+      "subtitle": "Rodada {{round}} · {{date}}",
+      "sheet": "Ver súmula"
+    },
+    "table": {
+      "title": "Como estamos na tabela",
+      "subtitle_one": "Classificação após {{count}} rodada, com o critério que desfez cada empate",
+      "subtitle_other": "Classificação após {{count}} rodadas, com o critério que desfez cada empate",
+      "full": "Ver a tabela completa"
+    },
+    "squad": {
+      "title": "Destaques do elenco",
+      "subtitle": "Artilharia e assistências da temporada, direto das súmulas",
+      "all": "Ver o elenco inteiro"
+    },
+    "membership": {
+      "title": "Faça parte do clube",
+      "subtitle": "Sócio do Arena entra mais barato, reserva quadra e escolhe o rumo do clube na assembleia.",
+      "cta": "Ver os planos"
+    },
+    "stats": {
+      "members": "Sócios ativos",
+      "squad": "Atletas no elenco",
+      "winRate": "Aproveitamento",
+      "goals": "Gols na temporada"
+    }
+  },
+  "squad": {
+    "title": "Elenco",
+    "subtitle_one": "{{count}} atleta inscrito no Campeonato Regional {{season}}",
+    "subtitle_other": "{{count}} atletas inscritos no Campeonato Regional {{season}}",
+    "filterPosition": "Posição",
+    "empty": "Nenhum atleta nesta posição",
+    "number": "Camisa",
+    "age_one": "{{count}} ano",
+    "age_other": "{{count}} anos",
+    "matches": "Jogos",
+    "goals": "Gols",
+    "assists": "Assistências",
+    "cards": "Cartões",
+    "profile": "Ver perfil",
+    "unavailableNote": "Fora da próxima rodada"
+  },
+  "player": {
+    "notFound": "Atleta não encontrado",
+    "notFoundText": "Esse jogador não está mais no elenco inscrito.",
+    "back": "Voltar ao elenco",
+    "season": "Temporada {{season}}",
+    "profile": "Ficha do atleta",
+    "born": "Nascimento",
+    "since": "No clube desde",
+    "foot": "Pé dominante",
+    "height": "Altura",
+    "weight": "Peso",
+    "minutes": "Minutos em campo",
+    "history": "Histórico de partidas",
+    "historyEmpty": "Ainda não entrou em campo nesta temporada.",
+    "cardsTitle": "Cartões e suspensão",
+    "cardsEmpty": "Nenhum cartão nesta temporada.",
+    "pending": "Amarelos pendentes",
+    "pendingHint_one": "A cada {{count}} amarelo o atleta cumpre um jogo de suspensão e o contador zera.",
+    "pendingHint_other": "A cada {{count}} amarelos o atleta cumpre um jogo de suspensão e o contador zera.",
+    "suspended": "Suspenso na rodada {{round}}",
+    "suspendedRounds": "Cumpre gancho nas rodadas {{rounds}}",
+    "started": "Titular",
+    "cameOn": "Entrou no {{minute}}'"
+  },
+  "standings": {
+    "title": "Tabela e resultados",
+    "subtitle_one": "Campeonato Regional {{season}} · {{count}} rodada disputada",
+    "subtitle_other": "Campeonato Regional {{season}} · {{count}} rodadas disputadas",
+    "tabTable": "Classificação",
+    "tabRounds": "Rodadas",
+    "position": "#",
+    "team": "Time",
+    "played": "J",
+    "won": "V",
+    "drawn": "E",
+    "lost": "D",
+    "goalsFor": "GP",
+    "goalsAgainst": "GC",
+    "diff": "SG",
+    "points": "P",
+    "form": "Últimos 5",
+    "zonePromo": "Zona de acesso",
+    "zoneRelegation": "Zona de rebaixamento",
+    "roundLabel": "Rodada {{round}}",
+    "notPlayed": "A disputar",
+    "legendTitle": "Legenda",
+    "legend": "J jogos · V vitórias · E empates · D derrotas · GP gols pró · GC gols contra · SG saldo · P pontos"
+  },
+  "match": {
+    "notFound": "Partida não encontrada",
+    "notFoundText": "Essa partida não faz parte do calendário desta temporada.",
+    "back": "Voltar ao calendário",
+    "lineups": "Escalações",
+    "ourLineup": "Arena",
+    "opponentLineup": "{{team}}",
+    "bench": "Banco de reservas",
+    "timeline": "Linha do tempo da súmula",
+    "timelineEmpty": "A súmula desta partida ainda não foi preenchida.",
+    "formation": "Formação {{formation}}",
+    "scheduledFor": "Marcada para {{date}}",
+    "postponed": "Partida adiada — nova data a definir",
+    "goals": "Gols",
+    "cards": "Cartões",
+    "substitutions": "Substituições",
+    "opponentPlayer": "Jogador do adversário"
+  },
+  "calendar": {
+    "title": "Calendário do clube",
+    "subtitle": "Jogos, treinos e eventos das próximas semanas",
+    "filterAll": "Tudo",
+    "empty": "Nenhum compromisso neste filtro",
+    "matchLink": "Ver a partida",
+    "upcomingMatches": "Próximos jogos",
+    "agenda": "Agenda da semana"
+  },
+  "membership": {
+    "title": "Seja sócio do Arena",
+    "subtitle": "Três planos, um clube. Escolha o seu e entre para a família alviverde.",
+    "plansTitle": "Planos",
+    "plansSubtitle": "Mensalidade sem fidelidade, cancelamento a qualquer momento.",
+    "perMonth": "/mês",
+    "choose": "Assinar o {{plan}}",
+    "chosen": "Plano escolhido",
+    "compare": "Comparativo de benefícios",
+    "join": {
+      "title": "Ficha de adesão",
+      "subtitle": "Preencha os dados e a secretaria conclui a matrícula em até dois dias úteis.",
+      "name": "Nome completo",
+      "email": "E-mail",
+      "document": "CPF",
+      "phone": "Telefone",
+      "plan": "Plano",
+      "submit": "Enviar ficha",
+      "success": "Ficha enviada! A secretaria entra em contato.",
+      "requiredName": "Informe seu nome completo",
+      "requiredEmail": "Informe um e-mail válido",
+      "requiredDocument": "Informe o CPF",
+      "requiredPhone": "Informe um telefone"
+    },
+    "card": {
+      "title": "Minha carteirinha",
+      "subtitle": "Situação do sócio de demonstração",
+      "since": "Sócio desde",
+      "plan": "Plano",
+      "fee": "Mensalidade",
+      "nextDue": "Competência em aberto",
+      "reserveRight": "Direito de reservar quadra",
+      "allowed": "Liberado",
+      "blocked": "Bloqueado",
+      "blockedText": "A mensalidade de {{month}} está vencida há {{days}} — acima do limite de {{limit}} de tolerância, a reserva de quadra fica bloqueada.",
+      "okText": "Mensalidades em dia. A reserva de campo e quadra está liberada.",
+      "settle": "Regularizar agora",
+      "settled": "Mensalidade quitada. Reserva liberada!"
+    }
+  },
+  "dashboard": {
+    "title": "Visão geral",
+    "subtitle": "O clube em números, direto das súmulas e da secretaria",
+    "kpi": {
+      "winRate": "Aproveitamento",
+      "winRateHint": "{{won}}V {{drawn}}E {{lost}}D em {{played}} jogos",
+      "members": "Sócios ativos",
+      "membersHint": "de {{total}} cadastrados",
+      "delinquency": "Inadimplência",
+      "delinquencyHint_one": "{{count}} sócio com mensalidade vencida",
+      "delinquencyHint_other": "{{count}} sócios com mensalidade vencida",
+      "nextMatch": "Próxima partida",
+      "nextMatchHint": "Rodada {{round}} · {{date}}"
+    },
+    "chart": {
+      "title": "Pontos acumulados por rodada",
+      "hint_one": "{{count}} rodada disputada",
+      "hint_other": "{{count}} rodadas disputadas",
+      "series": "Pontos"
+    },
+    "missing": {
+      "title": "Desfalques da rodada {{round}}",
+      "subtitle": "Quem a escalação não aceita e por quê",
+      "empty": "Elenco completo à disposição.",
+      "open": "Abrir escalação"
+    },
+    "scorers": {
+      "title": "Artilharia",
+      "empty": "Nenhum gol registrado ainda."
+    },
+    "upcoming": {
+      "title": "Próximos compromissos",
+      "empty": "Sem compromissos marcados."
+    }
+  },
+  "squadAdmin": {
+    "title": "Elenco",
+    "subtitle": "Cadastro dos atletas inscritos na temporada",
+    "new": "Novo jogador",
+    "edit": "Editar jogador",
+    "columns": {
+      "number": "#",
+      "name": "Atleta",
+      "position": "Posição",
+      "foot": "Pé",
+      "age": "Idade",
+      "fitness": "Físico",
+      "matches": "J",
+      "goals": "G",
+      "cards": "Cartões"
+    },
+    "form": {
+      "name": "Nome completo",
+      "nickname": "Como é chamado",
+      "number": "Número da camisa",
+      "position": "Posição",
+      "foot": "Pé dominante",
+      "birthAt": "Nascimento",
+      "since": "No clube desde",
+      "fitness": "Situação física",
+      "fitnessNote": "Laudo / observação",
+      "height": "Altura (cm)",
+      "weight": "Peso (kg)",
+      "requiredName": "Informe o nome",
+      "requiredNumber": "Informe um número entre 1 e 99"
+    },
+    "saved": "Atleta salvo.",
+    "removed": "Atleta removido do elenco.",
+    "removeConfirm": "Remover {{name}} do elenco?",
+    "removeText": "As súmulas em que ele aparece perdem o registro dele."
+  },
+  "lineup": {
+    "title": "Escalação",
+    "subtitle": "Rodada {{round}} contra {{opponent}} · {{venue}}",
+    "match": "Partida",
+    "formation": "Formação",
+    "starters": "Titulares",
+    "bench": "Banco",
+    "missing": "Desfalques",
+    "missingEmpty": "Ninguém fora por suspensão ou lesão.",
+    "slotEmpty": "Vaga livre",
+    "pickTitle": "Escolher para a vaga {{slot}}",
+    "pickHint": "A vaga {{slot}} pede {{positions}}. Quem está fora da posição entra com aviso; quem está indisponível não entra.",
+    "clear": "Tirar da vaga",
+    "natural": "Na posição",
+    "outOfPosition": "Fora de posição",
+    "unavailable": "Indisponível",
+    "warnOutOfPosition": "{{player}} é {{position}} e foi escalado na vaga {{slot}}.",
+    "blockedToast": "{{player}} não pode ser escalado: {{reason}}.",
+    "assigned": "{{player}} escalado na vaga {{slot}}.",
+    "reason": {
+      "suspenso": "suspenso",
+      "lesionado": "lesionado",
+      "transicao": "em transição física"
+    },
+    "cause": {
+      "amarelos": "3º cartão amarelo",
+      "vermelho": "cartão vermelho",
+      "vermelho-direto": "vermelho direto"
+    },
+    "roundsLeft_one": "cumpre {{count}} rodada de gancho",
+    "roundsLeft_other": "cumpre {{count}} rodadas de gancho",
+    "incomplete_one": "Falta {{count}} vaga para fechar o time.",
+    "incomplete_other": "Faltam {{count}} vagas para fechar o time.",
+    "complete_one": "Time completo com {{count}} titular.",
+    "complete_other": "Time completo com {{count}} titulares.",
+    "benchHint": "Toque em um atleta disponível para colocá-lo no banco.",
+    "available": "Disponíveis",
+    "saved": "Escalação salva.",
+    "formationChanged": "Formação alterada para {{formation}}."
+  },
+  "matches": {
+    "title": "Partidas",
+    "subtitle": "Calendário oficial do Campeonato Regional {{season}}",
+    "new": "Nova partida",
+    "edit": "Editar partida",
+    "columns": {
+      "round": "Rodada",
+      "date": "Data",
+      "opponent": "Adversário",
+      "venue": "Mando",
+      "field": "Local",
+      "score": "Placar",
+      "status": "Situação"
+    },
+    "form": {
+      "round": "Rodada",
+      "date": "Data e hora",
+      "opponent": "Adversário",
+      "venue": "Mando de campo",
+      "field": "Local",
+      "status": "Situação",
+      "goalsFor": "Gols do Arena",
+      "goalsAgainst": "Gols do adversário",
+      "scoreHint": "O placar de uma partida encerrada é recalculado a partir da súmula."
+    },
+    "openSheet": "Súmula",
+    "openLineup": "Escalação",
+    "saved": "Partida salva.",
+    "removed": "Partida removida.",
+    "removeConfirm": "Remover a partida da rodada {{round}}?",
+    "removeText": "A súmula e a escalação dessa partida são apagadas junto.",
+    "filterStatus": "Situação"
+  },
+  "sheet": {
+    "title": "Súmula",
+    "subtitle": "Rodada {{round}} · {{home}} {{score}} {{away}}",
+    "notFound": "Súmula não encontrada",
+    "notFoundText": "Essa partida não existe no calendário.",
+    "back": "Voltar às partidas",
+    "add": "Lançar ocorrência",
+    "kind": "Ocorrência",
+    "minute": "Minuto",
+    "player": "Atleta",
+    "opponentPlayer": "Adversário (sem atleta do Arena)",
+    "noteLabel": "Anotação do árbitro",
+    "addCta": "Lançar",
+    "timeline": "Ocorrências",
+    "timelineEmpty": "Nenhuma ocorrência lançada.",
+    "removeEvent": "Apagar ocorrência",
+    "added": "Ocorrência lançada — suspensões recalculadas.",
+    "removedEvent": "Ocorrência apagada — suspensões recalculadas.",
+    "suspensionsTitle": "Suspensões após esta súmula",
+    "suspensionsEmpty": "Nenhum atleta pega gancho a partir desta partida.",
+    "suspensionRow": "{{player}} — {{cause}} · fora da rodada {{rounds}}",
+    "score": "Placar derivado",
+    "scoreHint": "O placar acima é contado a partir das ocorrências, não digitado."
+  },
+  "championship": {
+    "title": "Campeonato",
+    "subtitle": "Tabela, artilharia e rodadas do Regional {{season}}",
+    "tabTable": "Tabela",
+    "tabScorers": "Artilharia",
+    "tabRounds": "Rodadas",
+    "scorers": {
+      "player": "Atleta",
+      "goals": "Gols",
+      "assists": "Assistências",
+      "matches": "Jogos",
+      "average": "Média",
+      "empty": "Nenhum gol registrado até aqui."
+    },
+    "roundSelect": "Rodada"
+  },
+  "courts": {
+    "title": "Quadras",
+    "subtitle": "Agenda semanal, reservas e conflitos",
+    "week": "Semana de {{date}}",
+    "prevWeek": "Semana anterior",
+    "nextWeek": "Próxima semana",
+    "court": "Quadra",
+    "newBooking": "Nova reserva",
+    "hourlyRate": "{{value}} / hora",
+    "openHours": "Aberta das {{from}} às {{to}}",
+    "form": {
+      "court": "Quadra",
+      "member": "Sócio",
+      "date": "Dia",
+      "from": "Das",
+      "to": "Às",
+      "submit": "Reservar"
+    },
+    "created": "Reserva confirmada.",
+    "canceled": "Reserva cancelada.",
+    "cancelConfirm": "Cancelar esta reserva?",
+    "error": {
+      "conflito": "Conflito de horário",
+      "conflitoText": "Já existe a reserva de {{member}} das {{from}} às {{to}} nesta quadra.",
+      "teto": "Teto semanal atingido",
+      "tetoText": "{{member}} já reservou {{used}} nesta semana e o limite é {{limit}}.",
+      "bloqueado": "Sócio inadimplente",
+      "bloqueadoText": "A mensalidade está vencida há {{days}} — a reserva fica bloqueada até a regularização.",
+      "fechado": "Fora do horário da quadra",
+      "fechadoText": "Esta quadra funciona das {{from}} às {{to}}.",
+      "horario": "Horário inválido",
+      "horarioText": "O fim precisa ser depois do início."
+    },
+    "legend": {
+      "booked": "Reservado",
+      "free": "Livre",
+      "canceled": "Cancelada"
+    },
+    "hoursUsed": "{{used}} de {{limit}} nesta semana",
+    "weekEmpty": "Nenhuma reserva nesta semana.",
+    "cancelReason": {
+      "conflito": "Recusada por conflito de horário"
+    },
+    "occupancy": "Ocupação da semana"
+  },
+  "members": {
+    "title": "Sócios",
+    "subtitle": "Quadro social, planos e histórico de pagamento",
+    "new": "Novo sócio",
+    "edit": "Editar sócio",
+    "columns": {
+      "name": "Sócio",
+      "plan": "Plano",
+      "status": "Situação",
+      "since": "Desde",
+      "dues": "Mensalidade",
+      "document": "Documento"
+    },
+    "form": {
+      "name": "Nome completo",
+      "email": "E-mail",
+      "document": "CPF",
+      "plan": "Plano",
+      "status": "Situação",
+      "joinedAt": "Sócio desde",
+      "requiredName": "Informe o nome",
+      "requiredEmail": "Informe um e-mail válido"
+    },
+    "filterPlan": "Plano",
+    "filterStatus": "Situação",
+    "onlyLate": "Só inadimplentes",
+    "drawer": {
+      "title": "Histórico do sócio",
+      "history": "Mensalidades",
+      "paid": "Paga em {{date}}",
+      "open": "Em aberto",
+      "markPaid": "Dar baixa",
+      "markOpen": "Estornar",
+      "blocked": "Reserva bloqueada há {{days}}",
+      "allowed": "Sem pendências — pode reservar",
+      "bookings": "Reservas recentes",
+      "bookingsEmpty": "Nenhuma reserva registrada."
+    },
+    "saved": "Sócio salvo.",
+    "removed": "Sócio removido.",
+    "removeConfirm": "Remover {{name}} do quadro social?",
+    "duesPaid": "Baixa registrada.",
+    "duesOpen": "Pagamento estornado."
+  },
+  "finance": {
+    "title": "Financeiro",
+    "subtitle": "Mensalidades, inadimplência e caixa do clube",
+    "month": "Competência",
+    "kpi": {
+      "billed": "Mensalidades do mês",
+      "billedHint_one": "{{count}} boleto emitido",
+      "billedHint_other": "{{count}} boletos emitidos",
+      "received": "Recebido",
+      "receivedHint_one": "{{count}} paga",
+      "receivedHint_other": "{{count}} pagas",
+      "open": "Em aberto",
+      "openHint_one": "{{count}} sem pagamento",
+      "openHint_other": "{{count}} sem pagamento",
+      "balance": "Saldo do mês",
+      "balanceHint": "Receitas menos despesas"
+    },
+    "chart": {
+      "title": "Receitas e despesas por mês",
+      "revenue": "Receitas",
+      "expense": "Despesas"
+    },
+    "duesTitle": "Mensalidades da competência",
+    "entriesTitle": "Lançamentos do mês",
+    "delinquentTitle": "Inadimplentes",
+    "delinquentEmpty": "Ninguém com mensalidade vencida.",
+    "columns": {
+      "member": "Sócio",
+      "plan": "Plano",
+      "amount": "Valor",
+      "paidAt": "Pagamento",
+      "description": "Descrição",
+      "category": "Categoria",
+      "kind": "Tipo",
+      "date": "Data",
+      "late": "Atraso"
+    },
+    "kind": {
+      "receita": "Receita",
+      "despesa": "Despesa"
+    },
+    "category": {
+      "patrocinio": "Patrocínio",
+      "bilheteria": "Bilheteria",
+      "quadras": "Locação de quadras",
+      "bar": "Bar e lanchonete",
+      "eventos": "Eventos",
+      "arbitragem": "Arbitragem",
+      "material": "Material esportivo",
+      "manutencao": "Manutenção",
+      "comissao": "Comissão técnica",
+      "transporte": "Transporte",
+      "utilidades": "Água, luz e internet",
+      "mensalidades": "Mensalidades"
+    },
+    "empty": "Nenhum lançamento nesta competência."
+  },
+  "settings": {
+    "title": "Configurações",
+    "subtitle": "Perfil, clube, regras da competição e preferências",
+    "tabs": {
+      "profile": "Perfil",
+      "club": "Clube",
+      "rules": "Regras",
+      "appearance": "Aparência"
+    },
+    "profile": {
+      "name": "Nome",
+      "email": "E-mail",
+      "role": "Função",
+      "registration": "Registro na federação",
+      "saved": "Perfil atualizado."
+    },
+    "club": {
+      "name": "Nome do clube",
+      "shortName": "Sigla",
+      "city": "Cidade",
+      "field": "Campo mandante",
+      "founded": "Fundação",
+      "saved": "Dados do clube atualizados."
+    },
+    "rules": {
+      "yellows": "Amarelos para suspensão",
+      "yellowsHint": "Ao atingir esse total o atleta cumpre um jogo e o contador zera.",
+      "red": "Jogos por cartão vermelho",
+      "directRed": "Jogos por vermelho direto",
+      "weekly": "Teto de horas de reserva por sócio/semana",
+      "blockDays": "Dias de atraso que bloqueiam a reserva",
+      "prices": "Mensalidade por plano",
+      "saved": "Regras atualizadas — suspensões e reservas já usam os novos valores."
+    },
+    "appearance": {
+      "darkMode": "Modo escuro",
+      "darkModeHint": "A preferência fica salva neste navegador.",
+      "language": "Idioma",
+      "reset": "Restaurar dados de demonstração",
+      "resetHint": "Volta o elenco, o campeonato, as quadras e o quadro social ao estado original.",
+      "resetCta": "Restaurar",
+      "resetDone": "Dados de demonstração restaurados."
+    }
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "text": "O link que você seguiu não existe mais — ou nunca existiu no vestiário.",
+    "home": "Ir para o início",
+    "squad": "Ver o elenco"
+  },
+  "notifications": {
+    "suspension": "{{name}} está suspenso na rodada {{round}}",
+    "dues_one": "{{count}} sócio com mensalidade vencida",
+    "dues_other": "{{count}} sócios com mensalidade vencida",
+    "match": "Rodada {{round}} contra {{opponent}}"
+  }
+}
