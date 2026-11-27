@@ -8,8 +8,6 @@ Um clube de futebol amador com os dois lados, feito em Angular 19, TypeScript e 
 
 Cinco regras sustentam o template, e nenhuma delas é campo gravado. A suspensão é derivada das súmulas em ordem de rodada — três amarelos dão um jogo de gancho e zeram o contador, o vermelho dá um jogo e o vermelho direto dá dois —, então lançar um cartão já muda quem pode ser escalado na rodada seguinte. A escalação recusa o jogador indisponível dizendo exatamente por quê, e deixa entrar com aviso quem está fora da posição natural. A tabela desempata em ordem — pontos, vitórias, saldo, gols pró e, por último, o confronto direto — e mostra o critério que separou cada par, inclusive um par que só o confronto direto resolveu. A reserva é recusada quando bate com outra (dizendo com qual) ou quando o sócio passa do teto semanal. E o sócio com mensalidade vencida além da carência perde o direito de reservar, o que aparece também na carteirinha pública dele. Um elenco de 26 atletas, doze clubes, 22 rodadas com 14 já disputadas, súmulas completas, quatro quadras com cerca de setenta reservas na semana corrente e 180 sócios com seis competências de mensalidade vêm como dados de exemplo, persistidos em `localStorage`, sem backend nenhum.
 
-Prévia ao vivo: https://template.dev.br/preview/sportsclub-angular/
-
 ## Telas incluídas
 
 20 telas, cobrindo o site público e a área autenticada:
@@ -104,11 +102,7 @@ O mesmo sistema existe em cinco tecnologias, com as mesmas telas e a mesma ident
 - Laravel 11 + Blade: https://github.com/danilo62x/sportsclub-laravel
 - HTML estático: https://github.com/danilo62x/sportsclub-html
 
-O catálogo completo, de templates grátis e pagos, está em https://template.dev.br
-
-## Apoie este projeto
-
-Este template é gratuito e licenciado sob MIT. Se ele te poupou tempo, você pode apoiar o trabalho com uma doação em https://template.dev.br/doar?template=sportsclub-angular
+Mais templates gratuitos (painéis admin, sistemas por segmento e apps Flutter): https://github.com/danilo62x?tab=repositories
 
 ## Licença
 

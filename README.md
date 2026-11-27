@@ -8,8 +8,6 @@ An amateur football club with both of its sides, built with Angular 19, TypeScri
 
 Five rules carry the template, and none of them is a stored field. Suspensions are derived from the match sheets in round order — three yellows means one match banned and the counter resets, a red is one match and a straight red is two — so recording a card changes who can be picked for the next round. The lineup refuses an unavailable player and says exactly why, while an out-of-position player goes in with a warning. The table breaks ties in order — points, wins, goal difference, goals for and finally the head-to-head — and shows which criterion separated each pair, including a pair that only the head-to-head could settle. A booking is refused when it clashes with another one (naming it) or when the member is over the weekly cap. And a member whose fee is overdue beyond the grace period loses the right to book, which also shows on their public membership card. A 26-player squad, twelve clubs, 22 rounds with 14 already played, complete match sheets, four pitches with about seventy bookings in the current week and 180 members with six months of fees ship as seed data, persisted to `localStorage`, so nothing needs a backend.
 
-Live preview: https://template.dev.br/preview/sportsclub-angular/
-
 ## Pages included
 
 20 screens, covering the public site and the authenticated area:
@@ -104,11 +102,7 @@ The same system exists in five stacks, all sharing the screens and the visual id
 - Laravel 11 + Blade: https://github.com/danilo62x/sportsclub-laravel
 - Static HTML: https://github.com/danilo62x/sportsclub-html
 
-The full catalog of free and paid templates is at https://template.dev.br
-
-## Support this project
-
-This template is free and MIT licensed. If it saves you time, you can support the work with a donation at https://template.dev.br/doar?template=sportsclub-angular
+More free templates (admin dashboards, vertical systems and Flutter apps): https://github.com/danilo62x?tab=repositories
 
 ## License
 
